@@ -1,4 +1,4 @@
-![Riftline type specimen](Assets/Riftline-Preview.png)
+![Riftline type specimen](Assets/Riftline-Signal-Github-Header.svg)
 
 # Riftline FREE 1.0
 
