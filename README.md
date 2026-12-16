@@ -2,7 +2,7 @@
 
 ![Riftline type specimen](Assets/Riftline-Mass-GITHUB-Header.svg)
 
-# Riftline FREE 1.0
+# Riftline FREE VERSION 1.0
 
 BAREBONES PROJECTS®   //   CULTURE BY CONCEPT
 
